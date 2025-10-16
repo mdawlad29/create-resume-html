@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammad Awlad - CV</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- html2pdf -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- Google Fonts: Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Apply Inter font globally */
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      @media print {
+        body {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen bg-gray-100 m-20">
+    <div class="max-w-[210mm] mx-auto space-y-4">
+      <button
+        onclick="downloadPDF()"
+        class="no-print mb-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-6 rounded-lg shadow-lg transition duration-300"
+      >
+        Download as PDF
+      </button>
+
+      <div id="cv-content" class="bg-white shadow-xl py-8 px-8">
+        <header class="mb-4">
+          <div
+            class="flex flex-col sm:flex-row justify-between items-start gap-6 mb-4"
+          >
+            <div class="flex-1">
+              <h1 class="text-4xl font-bold mb-1 text-gray-900 leading-tight">
+                Mohammad <span class="text-indigo-700">Awlad</span>
+              </h1>
+
+              <p class="text-md text-gray-900 font-bold mb-2">
+                Software Engineer
+                <span class="font-normal text-indigo-700">
+                  JavaScript | TypeScript | React | Next | PWAs
+                </span>
+              </p>
+
+              <div
+                class="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-1 text-[11px]"
+              >
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M4.98 3.5C4.98 5.43 3.43 7 1.5 7S-2 5.43-2 3.5 3.43 0 1.5 0s3.48 1.57 3.48 3.5zM0 8h3v16H0zM8 8h3v2.34C12.47 8.58 14.15 8 16.4 8 21.07 8 22 10.69 22 15.14V24h-3v-8.26c0-2.3-.04-5.25-3.2-5.25-3.21 0-3.7 2.5-3.7 5.08V24H8V8z"
+                    />
+                  </svg>
+                  <a
+                    target="_blank"
+                    href="https://linkedin.com/in/mdawlad"
+                    class="text-gray-800"
+                  >
+                    mdawlad
+                  </a>
+                </div>
+
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.29 3.438 9.776 8.207 11.366.6.11.793-.26.793-.577v-2.02c-3.338.727-4.033-1.415-4.033-1.415-.546-1.39-1.333-1.76-1.333-1.76-1.09-.745.083-.73.083-.73 1.205.086 1.84 1.238 1.84 1.238 1.07 1.833 2.806 1.304 3.49.997.108-.775.418-1.305.76-1.606-2.665-.303-5.466-1.334-5.466-5.933 0-1.31.467-2.38 1.236-3.22-.124-.304-.536-1.524.117-3.176 0 0 1.008-.323 3.3 1.23a11.44 11.44 0 0 1 3.006-.404c1.02.004 2.045.137 3.005.403 2.29-1.553 3.296-1.23 3.296-1.23.656 1.652.244 2.872.12 3.176.772.84 1.235 1.91 1.235 3.22 0 4.61-2.806 5.625-5.48 5.92.43.37.815 1.102.815 2.222v3.293c0 .32.19.693.8.575A12.014 12.014 0 0 0 24 12.5C24 5.87 18.63.5 12 .5z"
+                    />
+                  </svg>
+                  <a
+                    target="_blank"
+                    href="https://github.com/mdawlad29"
+                    class="text-gray-800"
+                  >
+                    github.com/mdawlad29
+                  </a>
+                </div>
+
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M6.62 10.79a15.561 15.561 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V21a1 1 0 0 1-1 1C10.29 22 2 13.71 2 3a1 1 0 0 1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"
+                    />
+                  </svg>
+                  <span class="text-gray-800">+880 1518456520</span>
+                </div>
+
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M2 4c-1.104 0-2 .896-2 2v12a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V6c0-1.104-.896-2-2-2H2zm0 2h20v.01L12 13 2 6.01V6zm0 3.243 7.803 5.221a1 1 0 0 0 1.093 0L20 9.243V18H2V9.243z"
+                    />
+                  </svg>
+                  <span class="text-gray-800">mdawladbdinfo@gmail.com</span>
+                </div>
+
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 2C8.14 2 5 5.14 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.86-3.14-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"
+                    />
+                  </svg>
+                  <span class="text-gray-800">Dhaka, Bangladesh</span>
+                </div>
+
+                <div class="flex items-center gap-1.5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="12"
+                    height="12"
+                    fill="#432dd7"
+                    class="text-indigo-600 flex-shrink-0"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm5.93 6h-3.2c-.15-.54-.32-1.06-.5-1.54A7.93 7.93 0 0 1 17.93 8zM12 4c.68 0 1.35.08 2 .23-.28.52-.54 1.09-.76 1.72h-2.48c-.22-.63-.48-1.2-.76-1.72A8.017 8.017 0 0 1 12 4zM8.27 8H5.07a7.93 7.93 0 0 1 3.7-3.54c-.18.48-.35 1-.5 1.54zM4 12c0-.68.08-1.35.23-2h3.26c-.05.65-.09 1.32-.09 2s.04 1.35.09 2H4.23A8.06 8.06 0 0 1 4 12zm1.07 4h3.2c.15.54.32 1.06.5 1.54A7.93 7.93 0 0 1 5.07 16zM12 20a8.017 8.017 0 0 1-2-.23c.28-.52.54-1.09.76-1.72h2.48c.22.63.48 1.2.76 1.72A8.017 8.017 0 0 1 12 20zm3.73-4h3.2a7.93 7.93 0 0 1-3.7 3.54c.18-.48.35-1 .5-1.54zM19.77 14h-3.26c.05-.65.09-1.32.09-2s-.04-1.35-.09-2h3.26c.15.65.23 1.32.23 2s-.08 1.35-.23 2z"
+                    />
+                  </svg>
+                  <a
+                    target="_blank"
+                    href="https://awlad.vercel.app"
+                    class="text-gray-800"
+                  >
+                    awlad.com
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex-shrink-0">
+              <div class="w-32 h-32 rounded-full overflow-hidden">
+                <img
+                  src="https://i.ibb.co.com/whRhgYKw/awlad-passport-pic.jpg"
+                  alt="Profile"
+                  class="w-full h-full object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          <p class="text-[11px] text-gray-800 leading-relaxed text-justify">
+            Highly accomplished <strong>Software Engineer</strong> with over
+            <strong> Four years of progressive experience </strong> in front-end
+            software development. Recognized for expertise in
+            <strong>
+              managing and directing cross-functional applications</strong
+            >, adept at <strong> delivering complex features on time</strong>.
+            Proficient in <strong>TypeScript, ReactJS, and NextJS</strong>.
+            Demonstrated success in
+            <strong> orchestrating technology migrations</strong>, driving
+            innovation, and ensuring the highest level of software quality. A
+            forward-thinking engineer committed to continuous learning and
+            emerging technologies.
+          </p>
+        </header>
+
+        <!-- Technical Proficiency -->
+        <section class="mb-4">
+          <h2 class="text-lg font-bold text-indigo-700 flex items-center gap-1">
+            <svg
+              class="w-5 h-5 text-indigo-600"
+              viewBox="0 0 24 24"
+              fill="#432dd7"
+            >
+              <path d="M13 2L3 14h8l-2 8 10-12h-8l2-8z" />
+            </svg>
+            Technical Proficiency
+          </h2>
+
+          <div class="h-[1px] bg-gray-300 mb-3"></div>
+
+          <div class="space-y-1.5 text-[11px]">
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">Languages</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">
+                  JavaScript, TypeScript, HTML, CSS
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">Frameworks</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">
+                  ReactJS, NextJS, Angular, React Remix, ExpressJS
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">React Libraries</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">
+                  React Router, Redux, React Query, Formik, React-i18next,
+                  React-Select, React-Toastify
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">JavaScript Libraries</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">
+                  axios, momentjs, xtermjs, chart.js, monaco-editor, aos and
+                  more
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">Packaging & Bundling</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">Webpack, Vite, Babel</span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">CSS Frameworks</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">
+                  Tailwind CSS, Bootstrap, Material UI, Ant Design
+                </span>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-32 text-right">
+                <strong class="text-gray-900">Familiar With</strong>
+              </div>
+              <div class="flex-1 text-left">
+                <span class="text-gray-700">NodeJS, ExpressJS, PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="mb-4">
+          <h2 class="text-lg font-bold text-indigo-700 flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="#432dd7">
+              <path
+                d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"
+              />
+            </svg>
+            Experience
+          </h2>
+
+          <div class="h-[1px] bg-gray-300 mb-3"></div>
+
+          <div class="flex items-start gap-2">
+            <div class="w-32 text-right text-xs">
+              <strong class="text-gray-900 mt-1.5 block leading-[10px]">
+                PRESENT
+              </strong>
+              <span class="text-xs">Aug 2025</span>
+            </div>
+
+            <div class="flex-1 text-left border-l-[1px] border-gray-300 pl-2">
+              <div class="flex items-center justify-between mb-3">
+                <span class="text-[14px] font-bold text-gray-900">
+                  Software Engineer
+                </span>
+
+                <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-1">
+                    <!-- Home Icon -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-4 h-4 text-green-600"
+                      fill="#008000"
+                      viewBox="0 0 24 24"
+                    >
+                      <path d="M12 3l9 9h-3v9H6v-9H3l9-9z" />
+                    </svg>
+                    <p class="text-xs font-bold text-green-600">
+                      DocTime & Media365 Ltd.
+                    </p>
+                  </div>
+
+                  <div class="flex items-center gap-1">
+                    <!-- Location Icon -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-4 h-4 text-indigo-600"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M12 2C8.14 2 5 5.14 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.86-3.14-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"
+                      />
+                    </svg>
+                    <span class="text-[10px] font-semibold text-gray-700">
+                      Dhaka, Bangladesh
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <ul class="list-none space-y-1 text-gray-700 ml-6">
+                <!-- Arrow Icon for List -->
+                <li class="flex gap-1 text-xs">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Team Coordination :</strong> Collaborated closely
+                    with QA and UI/UX teams to translate product requirements
+                    into actionable tasks, ensuring smooth sprint delivery and
+                    consistent feature quality.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Shopify App Development :</strong> Leading the
+                    development of
+                    <strong>WINNSEO – an AI-powered SEO app for Shopify</strong>
+                    that helps merchants enhance visibility, manage metadata,
+                    and automate optimization across product pages.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>AI Integration :</strong> Integrated advanced AI
+                    models to automatically analyze product data, generate
+                    optimized titles, tags, and descriptions, improving search
+                    rankings and store discoverability without manual effort.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Feature Implementation :</strong> Built dynamic
+                    dashboards, real-time analytics, and keyword insights to
+                    help merchants track SEO performance effectively.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Project Estimation :</strong> Applied effective
+                    estimation methods using historical data and complexity
+                    analysis to plan deliverables and allocate resources
+                    accurately.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Technology Migration :</strong> Actively
+                    contributing to migration efforts from legacy React
+                    codebases to <strong>Remix</strong> and
+                    <strong>React.js</strong> for improved scalability,
+                    performance, and maintainability.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Cross-functional Leadership :</strong> Bridged
+                    communication between technical and non-technical teams to
+                    align engineering goals with business objectives and
+                    delivery milestones.
+                  </span>
+                </li>
+
+                <li class="flex gap-1 text-[10.5px]">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Performance Optimization :</strong> Improved API
+                    response times, caching, and build pipelines, resulting in
+                    faster load times and smoother app experience.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-4">
+          <h2 class="text-lg font-bold text-indigo-700 flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="#432dd7">
+              <path
+                d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"
+              />
+            </svg>
+            Education
+          </h2>
+          <div class="h-[1px] bg-gray-300 mb-3"></div>
+
+          <div class="space-y-2">
+            <div class="text-[11px] flex items-center gap-4">
+              <div class="w-32 text-right">
+                <span>2024 - Present</span>
+              </div>
+
+              <div class="flex-1 text-left">
+                <div>
+                  <p class="text-gray-900">
+                    Bachelor of Science in Computer Science & Engineering
+                  </p>
+                  <p class="font-bold text-gray-900">
+                    Northern University of Bangladesh
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-[11px] flex items-center gap-4">
+              <div class="w-32 text-right">
+                <span>2017 - 2022</span>
+              </div>
+
+              <div class="flex-1 text-left">
+                <div>
+                  <p class="text-gray-900">Diploma in Computer Science</p>
+                  <p class="font-bold text-gray-900">
+                    Bhola Polytechnic Institute
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-[11px] flex items-center gap-4">
+              <div class="w-32 text-right">
+                <span>2012 - 2017</span>
+              </div>
+
+              <div class="flex-1 text-left">
+                <div>
+                  <p class="text-gray-900">Science Group</p>
+                  <p class="font-bold text-gray-900">
+                    Banker hat co-operative high school
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Achievements -->
+        <section class="mb-4">
+          <h2 class="text-lg font-bold text-indigo-700 flex items-center gap-1">
+            <svg
+              class="w-5 h-5"
+              viewBox="0 0 24 24"
+              fill="#432dd7"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17 3V2a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v1H3v4a4 4 0 0 0 3.5 3.97A6 6 0 0 0 11 15v3H8v2h8v-2h-3v-3a6 6 0 0 0 4.5-4.03A4 4 0 0 0 21 7V3h-4ZM5 7V5h2v2a2 2 0 0 1-2 2Zm14 0a2 2 0 0 1-2 2V5h2v2Z"
+              />
+            </svg>
+            Achievements
+          </h2>
+
+          <div class="h-[1px] bg-gray-300 mb-3"></div>
+
+          <ul class="list-none space-y-1 text-gray-700">
+            <li class="flex gap-1 text-[10.5px]">
+              <div class="mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-2.5 h-2.5 mt-1 text-black"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                  />
+                </svg>
+              </div>
+              <span>
+                <strong>WinnSEO App Development:</strong> Successfully built and
+                deployed the <strong>WinnSEO App</strong> for Shopify, helping
+                merchants optimize store SEO and boost visibility across search
+                engines.
+              </span>
+            </li>
+
+            <li class="flex gap-1 text-[10.5px]">
+              <div class="mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-2.5 h-2.5 mt-1 text-black"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                  />
+                </svg>
+              </div>
+              <span>
+                <strong>App Adoption Milestone:</strong> Achieved
+                <strong>100 installations within 10 days</strong> of launching
+                the WinnSEO App, demonstrating rapid adoption and strong market
+                response.
+              </span>
+            </li>
+
+            <li class="flex gap-1 text-[10.5px]">
+              <div class="mt-1">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="w-2.5 h-2.5 mt-1 text-black"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                  />
+                </svg>
+              </div>
+              <span>
+                <strong>Employee of the Month:</strong> Recognized as
+                <strong>Employee of the Month</strong> at Softic OPC for
+                exceptional performance, dedication, and technical contribution
+                to key projects.
+              </span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Projects -->
+        <div>
+          <h2 class="text-lg font-bold text-indigo-700 flex items-center gap-1">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="#432dd7">
+              <path
+                d="M20 18c1.1 0 1.99-.9 1.99-2L22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"
+              />
+            </svg>
+            Key Projects
+          </h2>
+          <div class="h-[1px] bg-gray-300 mb-3"></div>
+
+          <div class="space-y-3">
+            <!-- Project One -->
+            <div>
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[18px] h-[18px] flex-shrink-0 text-indigo-700"
+                  fill="#432dd7"
+                  viewBox="0 0 512 512"
+                >
+                  <path
+                    d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm-16 288V176l96 80-96 80z"
+                  />
+                </svg>
+
+                <div class="flex-1">
+                  <div class="flex justify-between items-baseline">
+                    <h3 class="text-[14px] font-bold text-gray-900">
+                      WinnSEO APP
+                    </h3>
+                    <div class="flex items-center gap-1">
+                      <svg
+                        class="w-[12px] h-[12px] flex-shrink-0"
+                        fill="#432dd7"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M7 10h5v5H7z" />
+                        <path
+                          d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 
+            2v16c0 1.1.9 2 2 2h14c1.1 
+            0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 
+            18H5V8h14v13z"
+                        />
+                      </svg>
+                      <span class="text-xs text-gray-600 whitespace-nowrap">
+                        Aug 2024 - Present
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[10px] h-[10px] flex-shrink-0 text-indigo-700 mt-0.5"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14 3v2h3.59l-9.83 9.83 
+      1.41 1.41L19 6.41V10h2V3h-7z"
+                  />
+                  <path
+                    d="M5 5h5V3H5c-1.1 0-2 
+      .9-2 2v14c0 1.1.9 2 
+      2 2h14c1.1 0 2-.9 
+      2-2v-5h-2v5H5V5z"
+                  />
+                </svg>
+                <a
+                  target="_blank"
+                  href="https://apps.shopify.com/winnseo"
+                  class="text-xs text-indigo-600"
+                >
+                  https://apps.shopify.com/winnseo
+                </a>
+              </div>
+
+              <p class="text-xs text-gray-700 mt-1 text-justify leading-snug">
+                Designed and developed <strong>WinnSEO</strong>, an
+                <strong>AI-powered SEO optimization app</strong> for Shopify
+                merchants. The platform automates meta tag generation, keyword
+                analysis, and product content enhancement — helping store owners
+                increase visibility and improve organic rankings with minimal
+                effort.
+              </p>
+
+              <ul class="list-none mt-1 text-[10.5px] text-gray-700 ml-4">
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>AI Integration :</strong> Implemented intelligent
+                    algorithms that automatically analyze product titles,
+                    descriptions, and tags to generate optimized SEO metadata in
+                    real time.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Keyword Optimization :</strong> Developed a built-in
+                    keyword ranking tool that suggests high-performing search
+                    terms tailored to each product category.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Analytics Dashboard :</strong> Built an interactive
+                    dashboard where merchants can monitor page-level SEO health,
+                    AI suggestions, and real-time ranking performance.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Shopify App Integration :</strong> Integrated
+                    seamlessly with Shopify Admin using App Bridge and REST
+                    APIs, ensuring smooth merchant onboarding and data
+                    synchronization.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Performance Optimization :</strong> Improved API
+                    caching and state management with
+                    <strong>React Query</strong>, reducing load times and
+                    improving user experience.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Deployment & Adoption :</strong> Successfully
+                    deployed the app on Shopify App Store and reached
+                    <strong
+                      >100+ active installs within the first 10 days</strong
+                    >
+                    of launch, demonstrating strong merchant adoption.
+                  </span>
+                </li>
+              </ul>
+
+              <div class="flex flex-wrap gap-1 mt-2">
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >React Remix</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Shopify Polaris</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >GraphQL</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Context API</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Tailwind CSS</span
+                >
+              </div>
+            </div>
+
+            <!-- Project Two -->
+            <div>
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[18px] h-[18px] flex-shrink-0 text-indigo-700"
+                  fill="#432dd7"
+                  viewBox="0 0 512 512"
+                >
+                  <path
+                    d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm-16 288V176l96 80-96 80z"
+                  />
+                </svg>
+
+                <div class="flex-1">
+                  <div class="flex justify-between items-baseline">
+                    <h3 class="text-[14px] font-bold text-gray-900">
+                      E-tutor Online Course Platform
+                    </h3>
+                    <div class="flex items-center gap-1">
+                      <svg
+                        class="w-[12px] h-[12px] flex-shrink-0"
+                        fill="#432dd7"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M7 10h5v5H7z" />
+                        <path
+                          d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 
+            2v16c0 1.1.9 2 2 2h14c1.1 
+            0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 
+            18H5V8h14v13z"
+                        />
+                      </svg>
+                      <span class="text-xs text-gray-600 whitespace-nowrap">
+                        Jul 2025 - Present
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[10px] h-[10px] flex-shrink-0 text-indigo-700 mt-0.5"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14 3v2h3.59l-9.83 9.83 
+      1.41 1.41L19 6.41V10h2V3h-7z"
+                  />
+                  <path
+                    d="M5 5h5V3H5c-1.1 0-2 
+      .9-2 2v14c0 1.1.9 2 
+      2 2h14c1.1 0 2-.9 
+      2-2v-5h-2v5H5V5z"
+                  />
+                </svg>
+                <a
+                  target="_blank"
+                  href="https://e-tutor-online-course-platform.vercel.app/"
+                  class="text-xs text-indigo-600"
+                >
+                  https://e-tutor-online-course-platform.vercel.app/
+                </a>
+              </div>
+
+              <p class="text-xs text-gray-700 mt-1 text-justify leading-snug">
+                Built a modern and scalable
+                <strong>AI-driven online learning platform</strong>
+                that enables students to browse and enroll in courses, track
+                learning progress, and interact with instructors in real-time.
+                The platform supports personalized course recommendations,
+                secure user authentication, and dynamic dashboards for both
+                learners and tutors.
+              </p>
+
+              <ul class="list-none mt-1 text-[10.5px] text-gray-700 ml-4">
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>AI Integration :</strong> Implemented AI algorithms
+                    to analyze user learning patterns and recommend courses that
+                    best match student interests and performance trends.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Dynamic Course Management :</strong> Developed
+                    instructor and admin dashboards to manage course creation,
+                    lesson uploads, and real-time enrollment updates.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Interactive Learning Experience :</strong>
+                    Integrated video-based lessons, progress tracking, and
+                    review systems to enhance engagement and retention.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Performance Optimization :</strong> Optimized API
+                    communication, lazy loading, and state updates to ensure
+                    smooth navigation and fast page load times across the
+                    platform.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Secure Authentication :</strong> Implemented
+                    JWT-based authentication and route protection for a safe and
+                    personalized user experience.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Responsive UI :</strong> Designed a fully responsive
+                    layout using <strong>Tailwind CSS</strong> to provide
+                    seamless experiences across devices.
+                  </span>
+                </li>
+              </ul>
+
+              <div class="flex flex-wrap gap-1 mt-2">
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Angular</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >TypeScript</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Lucid-angular</span
+                >
+              </div>
+            </div>
+
+            <!-- Project Three -->
+            <div>
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[18px] h-[18px] flex-shrink-0 text-indigo-700"
+                  fill="#432dd7"
+                  viewBox="0 0 512 512"
+                >
+                  <path
+                    d="M256 48C141.1 48 48 141.1 48 256s93.1 208 208 208 208-93.1 208-208S370.9 48 256 48zm-16 288V176l96 80-96 80z"
+                  />
+                </svg>
+
+                <div class="flex-1">
+                  <div class="flex justify-between items-baseline">
+                    <h3 class="text-[14px] font-bold text-gray-900">
+                      Personal Portfolio Website
+                    </h3>
+                    <div class="flex items-center gap-1">
+                      <svg
+                        class="w-[12px] h-[12px] flex-shrink-0"
+                        fill="#432dd7"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M7 10h5v5H7z" />
+                        <path
+                          d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 
+            2v16c0 1.1.9 2 2 2h14c1.1 
+            0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 
+            18H5V8h14v13z"
+                        />
+                      </svg>
+                      <span class="text-xs text-gray-600 whitespace-nowrap">
+                        Aug 2025 - Present
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1 mb-1">
+                <svg
+                  class="w-[10px] h-[10px] flex-shrink-0 text-indigo-700 mt-0.5"
+                  fill="#432dd7"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M14 3v2h3.59l-9.83 9.83 
+      1.41 1.41L19 6.41V10h2V3h-7z"
+                  />
+                  <path
+                    d="M5 5h5V3H5c-1.1 0-2 
+      .9-2 2v14c0 1.1.9 2 
+      2 2h14c1.1 0 2-.9 
+      2-2v-5h-2v5H5V5z"
+                  />
+                </svg>
+                <a
+                  target="_blank"
+                  href="https://awlad.vercel.app/"
+                  class="text-xs text-indigo-600"
+                >
+                  https://awlad.vercel.app/
+                </a>
+              </div>
+
+              <p class="text-xs text-gray-700 mt-1 text-justify leading-snug">
+                Designed and developed a modern, full-stack
+                <strong>portfolio website</strong>
+                to showcase projects, technical skills, and blog posts. The
+                platform integrates a dynamic content management system with
+                <strong>Next.js</strong> on the frontend and
+                <strong>Express.js</strong> on the backend, ensuring
+                scalability, SEO optimization, and a smooth user experience
+                across all devices.
+              </p>
+
+              <ul
+                class="list-none mt-1 text-[10.5px] text-gray-700 ml-4 space-y-1"
+              >
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Interactive UI:</strong> Built smooth page
+                    transitions and scroll-based animations using
+                    <strong>Framer Motion</strong>
+                    and
+                    <strong> Tailwind CSS</strong> for a visually engaging
+                    experience.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Full-stack Integration:</strong> Developed a secure
+                    blog API with <strong>Express.js</strong> and
+                    <strong>MongoDB</strong> supporting JWT authentication and
+                    CRUD operations for content management.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Performance Optimization:</strong> Achieved a
+                    <strong> 90+ Lighthouse score</strong> by leveraging Next.js
+                    image optimization, static rendering, and caching
+                    strategies.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>SEO Enhancement:</strong> Implemented dynamic meta
+                    tags and schema markup for improved search visibility and
+                    click-through rates.
+                  </span>
+                </li>
+
+                <li class="flex gap-1">
+                  <div class="mt-1">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-2.5 h-2.5 mt-1 text-black"
+                      fill="#432dd7"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        d="M9.29 6.71L13.58 11l-4.29 4.29 1.42 1.42L16.41 11l-5.7-5.71z"
+                      />
+                    </svg>
+                  </div>
+                  <span>
+                    <strong>Responsive Design:</strong> Optimized layout for
+                    mobile, tablet, and desktop screens ensuring consistent
+                    accessibility and UX.
+                  </span>
+                </li>
+              </ul>
+
+              <div class="flex flex-wrap gap-1 mt-2">
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >NextJS</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >TypeScript</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >Framer Motion</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >ExpressJS</span
+                >
+                <span
+                  class="border border-indigo-200 text-[9px] px-1.5 py-0.5 rounded font-bold bg-indigo-50 text-indigo-700"
+                  >MongoDB</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      async function downloadPDF() {
+        const element = document.getElementById("cv-content");
+
+        const svgs = element.querySelectorAll("svg");
+        for (let svg of svgs) {
+          const canvas = document.createElement("canvas");
+          const ctx = canvas.getContext("2d");
+          const data = new XMLSerializer().serializeToString(svg);
+          const img = new Image();
+          const svgBlob = new Blob([data], {
+            type: "image/svg+xml;charset=utf-8",
+          });
+          const url = URL.createObjectURL(svgBlob);
+
+          await new Promise((resolve) => {
+            img.onload = () => {
+              canvas.width = svg.clientWidth || 24;
+              canvas.height = svg.clientHeight || 24;
+              ctx.drawImage(img, 0, 0);
+              svg.style.display = "none";
+              svg.parentNode.insertBefore(canvas, svg);
+              URL.revokeObjectURL(url);
+              resolve();
+            };
+            img.src = url;
+          });
+        }
+
+        const opt = {
+          margin: 0.2,
+          filename: "Mohammad_Awlad_Resume.pdf",
+          image: { type: "jpeg", quality: 1 },
+          html2canvas: { scale: 2, useCORS: true, logging: true },
+          jsPDF: { unit: "in", format: "a4", orientation: "portrait" },
+        };
+
+        html2pdf().set(opt).from(element).save();
+      }
+    </script>
+  </body>
+</html>
